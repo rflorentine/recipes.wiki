@@ -3,11 +3,6 @@
 makes 2 (9-inch) pie crusts (top & bottom for 1 pie)
 
 * Author: Natasha of [NatashasKitchen.com](https://natashaskitchen.com/)
-* Skill Level: Easy
-* Cost to Make: -
-* Keyword: Cream Cheese Pie Crust
-* Cuisine: American
-* Course: Dessert
 
 ### Ingredients
 
