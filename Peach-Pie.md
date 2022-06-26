@@ -9,7 +9,7 @@
 * 1/8 t. nutmeg
 * 1 t cinnamon
 * 1/4 c butter
-* 3 lbs fresh peaches — peeled and sliced
+* 3 lbs fresh ripe peaches — peeled and sliced
 
 ### Directions
 1. Make pie crust and refrigerate according to instructions.
@@ -18,7 +18,7 @@
   
 1. Put spices, and sugar in a bowl and mix it up.  Add peach mixture to bowl.  Allow peaches to sit in the mixture for about 5 minutes and then remove peaches from syrup and strain and put in another bowl with cornstarch.  Mix it up with the cornstarch.
 
-1. Roll out pie crust and put in pan.  Brush with egg white, if desired.
+1. Roll out bottom pie crust and put in pan.  Brush with egg white, if desired.
 
 1. Add strained peaches to the bottom crust.
 
