@@ -3,4 +3,4 @@ Welcome to the recipes wiki!
 
 * [Peach Pie](Peach-Pie)
 
-* [Natasha's Flaky Cream Cheese Pie Recipe](https://natashaskitchen.com/flaky-cream-cheese-pie-crust-recipe/)
+* [Natasha's Flaky Cream Cheese Pie Crust Recipe](https://natashaskitchen.com/flaky-cream-cheese-pie-crust-recipe/)
