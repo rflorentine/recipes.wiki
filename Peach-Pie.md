@@ -20,4 +20,6 @@
 
 1. Roll out pie crust and put in pan.  Brush with egg white, if desired.
 
+1. Roll out top crust and make into a lattice on top of the pie.
+
 1. Bake at 350 for 60 minutes until top is golden brown on a cookie sheet covered with foil. Use aluminum pie pan for best results.  After 30 minutes you may want to cover top crust with foil to prevent over-browning.
