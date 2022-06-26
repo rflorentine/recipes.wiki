@@ -1,4 +1,3 @@
-# Cream Cheese Pie Crust
 
 makes 2 (9-inch) pie crusts (top & bottom for 1 pie)
 
