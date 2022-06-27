@@ -24,7 +24,7 @@
 
 1. Roll out top crust and make into a lattice on top of the pie.
 
-1. Bake at 350 for 60 minutes until top is golden brown on a cookie sheet covered with foil. Use aluminum pie pan for best results.  After 30 minutes you may want to cover top crust with foil to prevent over-browning.
+1. Bake at 350 for 60 minutes until top is golden brown on a cookie sheet covered with foil. Use aluminum pie pan for best results. for a crispier bottom crust, bake on a [baking steel](https://www.googleadservices.com/pagead/aclk?sa=L&ai=DChcSEwipxMXN1sz4AhW7Pq0GHePhACQYABAKGgJwdg&ae=2&ohost=www.google.com&cid=CAESauD2bX6XyDxjfEGy2VVn1LernVsea0-eGhZHi9CgK8A3pygcUM0i75BqU-5wA0WF7_sXZw0LSeuL71-KBIGXXwzugcV5EpAwoH6wReJ0oUVVlCKztr7OKr02KEVH2BBaMGwszdlX5BPAvqk&sig=AOD64_2vhxtXRyUIXDX2vzU5FhK7z15zcg&ctype=5&q=&ved=2ahUKEwjP6LfN1sz4AhU6KkQIHUn_As0Q9aACKAB6BAgBEEE&adurl=)  After 30 minutes you may want to cover top crust with foil to prevent over-browning.
 
 
 [Pie Crust](Natasha's-Flaky-Cream-Cheese-Pie-Crust)
