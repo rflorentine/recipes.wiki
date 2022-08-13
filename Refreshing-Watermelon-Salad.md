@@ -1,11 +1,11 @@
-3 tablespoons lime juice 
-1 cup sliced red onion, cut lengthwise 
-15 cups cubed watermelon
-3 cups cubed English cucumber
-1 (8 ounce) package feta cheese, crumbled
-½ cup chopped fresh cilantro
-cracked black pepper
-sea salt
+* 3 tablespoons lime juice 
+* 1 cup sliced red onion, cut lengthwise 
+* 15 cups cubed watermelon
+* 3 cups cubed English cucumber
+* 1 (8 ounce) package feta cheese, crumbled
+* ½ cup chopped fresh cilantro
+* cracked black pepper
+* sea salt
 
 1. Chop red onion and pour on lime juice -- allow to marinate while putting in other ingredients
 2. Gently combine the watermelon, cucumber, and cilantro in a large bowl. Season with black pepper. 
