@@ -5,4 +5,4 @@ Welcome to the recipes wiki!
 
 * [Natasha's Flaky Cream Cheese Pie Crust Recipe](https://natashaskitchen.com/flaky-cream-cheese-pie-crust-recipe/)
 
-* [Refreshing Watermelon Salad](Refreshing Watermelon Salad
+* [Refreshing Watermelon Salad](Refreshing Watermelon Salad)
