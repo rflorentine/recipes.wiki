@@ -1,4 +1,4 @@
-###Ingredients
+### Ingredients
 
 * 2 pkg Impossible ground beef
 * 1/2 c. Heinz ketchup
@@ -8,7 +8,7 @@
 * 1 c. grated romano or fresh parmesan cheese
 * 1 - 4 T. milk
 
-Directions
+### Directions
 
 1. Mix all ingredients.
 1. Form into balls.
