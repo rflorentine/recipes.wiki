@@ -1,5 +1,6 @@
 Welcome to the recipes wiki!
 
+* [Chocolate Cake](Chocolate-Cake)
 
 * [Peach Pie](Peach-Pie)
 
