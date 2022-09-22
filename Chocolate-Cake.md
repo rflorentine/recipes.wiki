@@ -10,7 +10,7 @@ The frosting had 5 cups of powdered sugar.
 
 ## Ingredients for the Cake
 * 3/4 sugar (increase sugar if you like it sweeter)
-* 3/4 cup dark cocoa powder ([Rodelle's Cocoa Powder](https://www.amazon.com/Rodelle-Gourmet-Baking-Cocoa-Ounce/dp/B01M137W4Q)
+* 3/4 cup dark cocoa powder ([Rodelle's Cocoa Powder](https://www.amazon.com/Rodelle-Gourmet-Baking-Cocoa-Ounce/dp/B01M137W4Q))
 * 2 cups flour
 * 1 1/2 t. baking soda
 * 2 t. baking powder
