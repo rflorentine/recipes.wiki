@@ -4,7 +4,7 @@ Welcome to the recipes wiki!
 
 * [Chocolate Cake](Chocolate-Cake)
 
-* [Green Bean Casserole] (Green-Bean-Casserole)
+* [Green Bean Casserole](Green-Bean-Casserole)
 
 * [Meat Balls](Meat-balls)
 
