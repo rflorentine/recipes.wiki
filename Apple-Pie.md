@@ -5,6 +5,7 @@ Modified from [Deep Dish Apple Pie by Sally's Baking Addiction](https://sallysba
 * 1/4 cup granulated sugar
 * 1/4 cup all-purpose flour
 * 1 T. lemon juice
+* 2 Tablespoons melted butter
 * 1 1/2 teaspoons ground cinnamon
 * 1/4 teaspoon ground allspice
 * 1/4 teaspoon ground or fresh nutmeg
@@ -12,7 +13,7 @@ Modified from [Deep Dish Apple Pie by Sally's Baking Addiction](https://sallysba
 
 
 ## Directions
-1. In a large bowl, stir apple slices, sugar, flour, lemon juice, cinnamon, allspice and nutmeg together into fully combined.
+1. In a large bowl, stir apple slices, sugar, flour, lemon juice, butter, cinnamon, allspice and nutmeg together into fully combined.
 1. Set filling aside as oven preheats to **400 degrees.**
 1. Roll out chilled bottom crust until large enough for pan size and put in pan (leave top in frig).  Tuck it into the pan with your fingers make sure it is smooth.  Prick with a fork and brush with egg white (if desired)
 1. Roll out and cut the lattice for the pie
