@@ -1,5 +1,5 @@
 Borrowed from [Basics with Babbish](https://basicswithbabish.co/basicsepisodes/thanksgivingsides)
-## Ingredients
+### Ingredients for Green Beans
 * 4 cups fresh green beans (ends trimmed)
 
 ### Directions Green Beans
@@ -9,7 +9,7 @@ Borrowed from [Basics with Babbish](https://basicswithbabish.co/basicsepisodes/t
 
 1. After mixing them around to cool, drain the water
 
-### French fried onions:
+### French Fried Onions:
 
 * 2 large onions
 * 1 cup buttermilk
@@ -27,7 +27,7 @@ Borrowed from [Basics with Babbish](https://basicswithbabish.co/basicsepisodes/t
 
 1. Remove and place on a plate lined with paper towels. Season with salt. Set aside.
 
-### Cream of mushroom:
+### Cream of Mushroom:
 
 * 8 ounces Crimini mushrooms (stemmed and sliced)
 * 3 Tbsp butter
