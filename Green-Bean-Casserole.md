@@ -2,6 +2,22 @@ Borrowed from [Basics with Babbish](https://basicswithbabish.co/basicsepisodes/t
 ### Ingredients for Green Beans
 * 4 cups fresh green beans (ends trimmed)
 
+### Shopping List
+* 4 cups fresh green beans (french if avaiable)
+* 2 large onions
+* milk
+* flour
+* vegetable oil for frying
+* 8 oz Crimini Mushrooms
+* Butter
+* Garlic
+* Cognac
+* Chicken Stock
+* Heavy cream
+* Soy Sauce
+
+
+
 ### Directions Green Beans
 1. Cut the stems off your green beans and then slice into 1 inch pieces.
 
