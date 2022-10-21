@@ -4,7 +4,7 @@ Modified from [Deep Dish Apple Pie by Sally's Baking Addiction](https://sallysba
 * 10-12 cups of 1/4" apple slices
 * 3 Tablespoons granulated sugar
 * 1/4 cup all-purpose flour
-* 1 T. lemon juice
+* 1 Tablespoons lemon juice
 * 2 Tablespoons melted butter
 * 1 1/2 teaspoons ground cinnamon
 * 1/4 teaspoon ground allspice
