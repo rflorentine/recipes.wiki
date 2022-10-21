@@ -20,6 +20,7 @@ Modified from [Deep Dish Apple Pie by Sally's Baking Addiction](https://sallysba
 1. Set filling aside as oven preheats to **400 degrees.**
 1. Roll out chilled bottom crust until large enough for pan size and put in pan (leave top in frig).  Tuck it into the pan with your fingers make sure it is smooth.  Prick with a fork and brush with egg white (if desired)
 1. Roll out and cut the lattice for the pie
+1. Drain apples before putting in pie so that liquid does not make pie soggy
 1. Pack the pie with apples layering evenly across the pie
 1. Brush pie with egg wash
 1. To prevent leakage, place the pie on a large aluminum baking sheet covered in foil.
