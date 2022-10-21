@@ -1,6 +1,6 @@
 ### Ingredients
 
-* 2 pkg Impossible ground beef
+* 2 pkg ground beef or impossible ground beef
 * 1/2 c. Heinz ketchup
 * 1 cup bread crumbs
 * 1 T. minced garlic
