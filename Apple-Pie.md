@@ -1,3 +1,5 @@
+Modified from [Deep Dish Apple Pie by Sally's Baking Addiction](https://sallysbakingaddiction.com/deep-dish-apple-pie/)
+
 ## Ingredients
 * 10-12 cups of 1/4" apple slices
 * 1/4 cup granulated sugar
