@@ -10,7 +10,7 @@ Welcome to the recipes wiki!
 
 * [Meat Balls](Meat-Balls)
 
-* (Mushroom Gravy)[Mushroom-Gravy]
+* [Mushroom Gravy](Mushroom-Gravy)
 
 * [Natasha's Flaky Cream Cheese Pie Crust Recipe](https://natashaskitchen.com/flaky-cream-cheese-pie-crust-recipe/)
 
