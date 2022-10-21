@@ -17,7 +17,7 @@ Borrowed from [Basics with Babbish](https://basicswithbabish.co/basicsepisodes/t
 * Vegetable oil (enough to fry onions in a cast iron)
 * Kosher salt
 
-## Directions French Fried Onions
+### Directions French Fried Onions
 
 1. Start by cutting 2 large onions in half and slicing them thinly using a mandoline. Place in a bowl and add 1 cup of buttermilk, covering the onions. Let sit for 15 minutes.
 
