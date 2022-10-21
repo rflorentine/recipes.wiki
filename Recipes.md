@@ -16,6 +16,8 @@ Welcome to the recipes wiki!
 
 * [Peach Pie](Peach-Pie)
 
+* [Roast Chicken](Roast Chicken)
+
 * [Refreshing Watermelon Salad](Refreshing-Watermelon-Salad)
 
 
