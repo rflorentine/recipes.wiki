@@ -21,16 +21,6 @@ The frosting had 5 cups of powdered sugar.
 * 1 cup buttermilk
 * 1/2 cup expresso coffee, room temperature
 
-## Ingredients for the Frosting
-* 1 3/4 cups butter, room temperature
-* 1/2 cup cream cheese, room temperature
-* 1 1/2 cups cocoa powder (prefer
-* 2-2 2/2 cups powdered sugar
-* 1/2 cup expresso coffee, room temperature
-* 1 Tablespoon vanilla extract
-* 1-2 tsp of milk, half-and-half or heavy cream
-* dash of salt to taste
-
 ## Directions for Cake
 1. Preheat oven to 350%. Grease and line your pans with parchment paper.  Make sure to grease the sides of the pan well. I like to grease with unsalted butter.
 1. In a large bowl whisk together cocoa powder, sugar, flour, baking soda, baking powder, and salt.
@@ -39,6 +29,16 @@ The frosting had 5 cups of powdered sugar.
 1. Add room temperature brewed coffee, mixing until just combined.
 1. Pour batter into prepared pans and bake for about 30 minutes.  I usually check after 20 with knife inserted in center of cake comes out clean
 1. Cool completely on wire rack before frosting.
+
+## Ingredients for the Frosting
+* 1 3/4 cups butter, room temperature
+* 1/2 cup cream cheese, room temperature
+* 1 1/2 cups cocoa powder (prefer
+* 1 1/2 - 2 cups powdered sugar
+* 1/2 cup expresso coffee, room temperature
+* 1 Tablespoon vanilla extract
+* 1-2 tsp of milk, half-and-half or heavy cream
+* dash of salt to taste
 
 ## Directions for Frosting
 1. Place butter and cream cheese in a bowl.  
