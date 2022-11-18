@@ -12,6 +12,10 @@ Links to recipes:
 * [Mushroom Gravy](https://github.com/rflorentine/recipes/wiki/Mushroom-Gravy)
 * [Peach Pie](https://github.com/rflorentine/recipes/wiki/Peach-Pie)
 * [Pot Roast with InstaPot](https://github.com/rflorentine/recipes/wiki/Pot-Roast-with-InstaPot)
+* [Pumpkin Pie](https://github.com/rflorentine/recipes/wiki/Pumpkin-Pie)
 * [Refreshing Watermelon Salad](https://github.com/rflorentine/recipes/wiki/Refreshing-Watermelon-Salad)
 * [Roast Chicken](https://github.com/rflorentine/recipes/wiki/Roast-Chicken)
+* [Royal Icing for decorations](https://github.com/rflorentine/recipes/wiki/Royal-Icing-for-Decorations)
+* [Royal Icing for Gingerbread Houses](https://github.com/rflorentine/recipes/wiki/Royal-Icing-for-Gingerbread-houses-and-Flooding)
+* [Sweet Potato Pie](https://github.com/rflorentine/recipes/wiki/Sweet-Potato-Pie)
 
