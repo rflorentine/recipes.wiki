@@ -2,9 +2,12 @@ Welcome to the recipes wiki!
 
 Links to recipes:
 * [Apple Pie](https://github.com/rflorentine/recipes/wiki/Apple-Pie)
+* [Carrot-Apple Slaw](https://github.com/rflorentine/recipes/wiki/Carrot-Apple-Slaw)
+* [Cream Cheese Pie Crust](https://github.com/rflorentine/recipes/wiki/Natasha's-Flaky-Cream-Cheese-Pie-Crust)
 * [Chocolate Cake](https://github.com/rflorentine/recipes/wiki/Chocolate-Cake)
 * [Green Bean Casserole](https://github.com/rflorentine/recipes/wiki/Green-Bean-Casserole)
-* [Cream Cheese Pie Crust](https://github.com/rflorentine/recipes/wiki/Natasha's-Flaky-Cream-Cheese-Pie-Crust)
+* [Japanese Cheese Cake](https://github.com/rflorentine/recipes/wiki/Japanese-Cheese-Cake)
+* [Mac and Cheese](https://github.com/rflorentine/recipes/wiki/Mac-and-Cheese)
 * [Meatballs](https://github.com/rflorentine/recipes/wiki/Meat-Balls)
 * [Mushroom Gravy](https://github.com/rflorentine/recipes/wiki/Mushroom-Gravy)
 * [Peach Pie](https://github.com/rflorentine/recipes/wiki/Peach-Pie)
