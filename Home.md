@@ -28,7 +28,7 @@ Misc:
 * [Royal Icing for decorations](https://github.com/rflorentine/recipes/wiki/Royal-Icing-for-Decorations)
 * [Royal Icing for Gingerbread Houses](https://github.com/rflorentine/recipes/wiki/Royal-Icing-for-Gingerbread-houses-and-Flooding)
 
-[Thanksgiving To-Do List](https://github.com/rflorentine/recipes/wiki/)
+[Thanksgiving To-Do List](https://github.com/rflorentine/recipes/wiki/To-Do-List-for-Thanksgiving)
 
 
 
