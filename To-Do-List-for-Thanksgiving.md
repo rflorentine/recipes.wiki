@@ -1,3 +1,4 @@
+1. Make pies the day before.
 1. Make mushroom broth for gravy and extra for basting field roast.
 1. Prepare chicken according to recipe
 1. Bake the chicken
