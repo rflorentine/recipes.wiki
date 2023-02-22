@@ -53,7 +53,7 @@ The frosting had 5 cups of powdered sugar.
 1. Cut off highest peaked area of top layer with a knife so that it lays fairly evenly and flat on bottom layer.  Ice top and sides of cake turning as needed to ice the sides.  
 1. Decorate with sides with finely chopped walnuts or chocolate jimmies
 
-##Roasted Walnuts
+## Roasted Walnuts
 Roast walnuts at 350 degrees for 6 minutes, stirring at 3 minutes.
 
 
