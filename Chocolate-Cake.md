@@ -51,7 +51,13 @@ The frosting had 5 cups of powdered sugar.
 1. Turn bottom layer upside down onto a plate so that peaked area of cake is on the bottom.  If it is too peaked, and cake is too high off plate, removed peaked area by slicing off with knife.
 1. Frost top of bottom layer to make it flat and even
 1. Cut off highest peaked area of top layer with a knife so that it lays fairly evenly and flat on bottom layer.  Ice top and sides of cake turning as needed to ice the sides.  
-1. Decorate with nuts or chocolate jimmies
+1. Decorate with sides with finely chopped walnuts or chocolate jimmies
+
+##Roasted Walnuts
+Roast walnuts at 350 for 6 minutes, stirring at 3 minutes.
+
+
+
 
 
 
