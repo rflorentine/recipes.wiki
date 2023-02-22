@@ -22,7 +22,7 @@ The frosting had 5 cups of powdered sugar.
 * 1/2 cup expresso coffee, room temperature
 
 ## Directions for Cake
-1. Preheat oven to 350%. Grease and line your pans with parchment paper.  Make sure to grease the sides of the pan well. I like to grease with unsalted butter.
+1. Preheat oven to 350 degrees. Grease and line your pans with parchment paper.  Make sure to grease the sides of the pan well. I like to grease with unsalted butter.
 1. In a large bowl whisk together cocoa powder, sugar, flour, baking soda, baking powder, and salt.
 1. Whisk oil, vanilla eggs and butter milk in a separate bowl.
 1. Pour wet ingredients into dry ingredients and whisk until no lumps remain
@@ -54,7 +54,7 @@ The frosting had 5 cups of powdered sugar.
 1. Decorate with sides with finely chopped walnuts or chocolate jimmies
 
 ##Roasted Walnuts
-Roast walnuts at 350 for 6 minutes, stirring at 3 minutes.
+Roast walnuts at 350 degrees for 6 minutes, stirring at 3 minutes.
 
 
 
