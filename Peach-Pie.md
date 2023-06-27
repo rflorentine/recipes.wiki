@@ -9,7 +9,8 @@
 * 1/4 t. nutmeg
 * 2 t cinnamon
 * 3/8 c butter
-* 5 lbs fresh ripe peaches — peeled and sliced
+* 5 lbs fresh peaches — peeled and cut into chunks -- 
+  NOTE: if peaches are less ripe they hold together better 
 * 1 Phillipine mango adds a nice touch to the pie (optional)
 
 ### Directions
