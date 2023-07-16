@@ -10,7 +10,7 @@ makes 2 (9-inch) pie crusts (top & bottom for 1 pie)
 * 1/2 tsp salt
 * 1 1/2 sticks (12 tbsp) COLD, unsalted butter, cut into 1/4″ cubes
 * 6 oz (3/4 package) COLD cream cheese, cut into 1/4″ cubes
-* 3 to 5 Tbsp cold heavy whipping cream or half and half
+* 1 to 2 Tbsp cold heavy whipping cream or half and half
 
 ### Directions for Food processor
 
