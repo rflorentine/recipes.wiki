@@ -1,14 +1,14 @@
 # Peach Pie
 ### Ingredients
-* 3/8c brown sugar 
-* 3/8c white sugar
-* 3/8c lemon juice
-* 3/8c orange juice
+* 1/2c brown sugar 
+* 1/2c white sugar
+* 1/2c lemon juice
+* 1/2c orange juice
 * 3.5T cornstarch
 * 2t vanilla (optional)
-* 1/4 t. nutmeg
-* 2 t cinnamon
-* 3/8 c butter
+* 1/2 t. nutmeg
+* 3t cinnamon
+* 1/2c butter
 * 5 lbs fresh peaches — cut into chunks -- 
   NOTE: if peaches are less ripe they hold together better 
 * 1 Phillipine mango adds a nice touch to the pie (optional)
