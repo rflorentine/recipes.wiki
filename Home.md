@@ -7,6 +7,7 @@ Desserts:
 * [Japanese Cheese Cake](https://github.com/rflorentine/recipes/wiki/Japanese-Cheese-Cake)
 * [Peach Pie](https://github.com/rflorentine/recipes/wiki/Peach-Pie)
 * [Pumpkin Pie](https://github.com/rflorentine/recipes/wiki/Pumpkin-Pie)
+* [Pumpkin Cheesecake Cookies] (https://www.delish.com/cooking/recipe-ideas/a44178862/pumpkin-cheesecake-cookies-recipe/)
 * [Sweet Potato Pie](https://github.com/rflorentine/recipes/wiki/Sweet-Potato-Pie)
 
 
