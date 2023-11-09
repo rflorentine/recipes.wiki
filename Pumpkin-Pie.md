@@ -1,5 +1,5 @@
 ## Ingredients
-* 1 unbaked pie crust (Trader Joe's works here or use the recipe [here](https://github.com/rflorentine/recipes/wiki/Natasha's-Flaky-Cream-Cheese-Pie-Crust)
+* 1 unbaked pie crust (Trader Joe's works here or use the recipe [here](https://github.com/rflorentine/recipes/wiki/Natasha's-Flaky-Cream-Cheese-Pie-Crust))
 * 1 15-ounce can of pumpkin puree (2 cups)
 * 1/4 cup granulated sugar
 * 1/4 cup brown sugar
