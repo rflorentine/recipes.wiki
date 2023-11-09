@@ -15,7 +15,7 @@
 
 ## Tools
 * 1 9 1/2 inch deep dish pie plate
-* Pie weights
+* Pie weights or beans to fill pie crust
 * Saucepan
 * Parchment paper
 * Baking sheet
@@ -24,7 +24,7 @@
 
 ## Directions for Pie Crust
 1. Make Pie Crust [Natasha's Pie Crust](Natasha's-Flaky-Cream-Cheese-Pie-Crust)
-1. Blind bake the pie crust. Line the pie crust with parchment paper and fill with pie weights.  Bake until edges start to brown -- about 10 minutes.  Remove weights and bake for 5 more minutes.
+1. Blind bake the pie crust. Line the pie crust with parchment paper and fill with pie weights or beans.  Bake until edges start to brown -- about 10 minutes.  Remove weights and bake for 5 more minutes.
 1. Remove from oven and cool on rack.
 
 ## Directions for Pumpkin Filling
