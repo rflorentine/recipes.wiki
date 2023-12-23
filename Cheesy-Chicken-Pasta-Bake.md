@@ -6,7 +6,7 @@ Adapted from [Eating Well recipe](https://www.eatingwell.com/recipe/8062234/chee
 * 1 cup finely chopped yellow onion
 * 3 tablespoons chopped fresh oregano
 * 2 tablespoons finely chopped garlic
-* 1 finely chopped chipotle chile in adobo sauce (about 1 Tbsp)
+* 1/2 finely chopped chipotle chile in adobo sauce (about 1 Tbsp)
 * 1 (24-ounce) jar Rao's Marinara Sauce
 * 3 ounces cream cheese, softened
 * 3 cups stemmed and chopped kale
