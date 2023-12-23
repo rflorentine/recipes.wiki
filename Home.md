@@ -22,6 +22,7 @@ Sides
 
 
 Mains:
+* [Cheesy Chicken Pasta Bake](https://github.com/rflorentine/recipes/wiki/Cheesy-Chicken-Pasta-Bake)
 * [Meatballs](https://github.com/rflorentine/recipes/wiki/Meat-Balls)
 * [Pot Roast with InstaPot](https://github.com/rflorentine/recipes/wiki/Pot-Roast-with-InstaPot)
 * [Roast Chicken](https://github.com/rflorentine/recipes/wiki/Roast-Chicken)
