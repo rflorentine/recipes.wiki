@@ -26,4 +26,4 @@ Adapted from [Eating Well recipe](https://www.eatingwell.com/recipe/8062234/chee
 1. Add kale; cook, stirring constantly, until just wilted, about 2 minutes. 
 1. Remove from heat; stir in the pasta, chicken and 1 1/2 cup Gouda. Sprinkle with the remaining 1 1/2 cup Gouda.
 1. Cover with foil and bake until the cheese is melted, about 25 minutes. Remove from oven; discard foil.
-1. Increase oven temperature to broil and preheat for 5 minutes. Return the pan to the oven; broil until the cheese is browned in a few spots, 3 to 5 minutes.
+1. Increase oven temperature to 400 and set on browning and preheat for 5 minutes. Return the pan to the oven; broil until the cheese is browned in a few spots, 3 to 5 minutes.
