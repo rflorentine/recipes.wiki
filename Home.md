@@ -1,4 +1,5 @@
 Welcome to the recipes wiki!
+Fully Tested recipes have a ++
 
 Desserts:
 * [Apple Pie](https://github.com/rflorentine/recipes/wiki/Apple-Pie)
