@@ -18,7 +18,7 @@
 * 1/2 teaspoon freshly ground black pepper, or more to taste
 * 2 lemons
 * 1/3 cup fresh lemon juice
-[Washington Post](https://www.washingtonpost.com/recipes/greek-lentil-and-spinach-soup-lemon/)
+
 # Directions
 ## Step 1
 In a large pot over medium-high heat, combine the lentils, stock or water, jalapeño, coriander, cumin, oregano and bay leaves. Bring to a boil, then reduce the heat to low. Simmer, partially covered, until the lentils are tender, about 30 minutes.
