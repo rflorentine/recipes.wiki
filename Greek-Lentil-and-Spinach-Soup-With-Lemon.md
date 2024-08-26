@@ -1,4 +1,4 @@
-(from the [Washington Post](https://www.washingtonpost.com recipes greek‐lentil‐and‐spinach‐soup‐lemon ))
+(from the [Washington Post](https://www.washingtonpost.com/recipes/greek-lentil-and-spinach-soup-lemon/)
 # Ingredients
 * 1 pound brown or large green lentils, rinsed and picked over
 * 10 cups vegetable broth or water
