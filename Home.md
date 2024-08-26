@@ -16,6 +16,9 @@ Salads:
 * [Carrot-Apple Slaw++](https://github.com/rflorentine/recipes/wiki/Carrot-Apple-Slaw)
 * [Refreshing Watermelon Salad++](https://github.com/rflorentine/recipes/wiki/Refreshing-Watermelon-Salad)
 
+Soups
+*[Greek-Lentil-and-Spinach-Soup-With-Lemon](https://github.com/rflorentine/recipes/wiki/Greek-Lentil-and-Spinach-Soup-With-Lemon)
+
 Sides
 * [Green Bean Casserole](https://github.com/rflorentine/recipes/wiki/Green-Bean-Casserole)
 * [Mac and Cheese++](https://github.com/rflorentine/recipes/wiki/Mac-and-Cheese)
