@@ -17,7 +17,7 @@ Salads:
 * [Refreshing Watermelon Salad++](https://github.com/rflorentine/recipes/wiki/Refreshing-Watermelon-Salad)
 
 Soups
-* [Greek-Lentil-and-Spinach-Soup-With-Lemon](https://github.com/rflorentine/recipes/wiki/Greek-Lentil-and-Spinach-Soup-With-Lemon)
+* [Greek-Lentil-and-Spinach-Soup-With-Lemon++](https://github.com/rflorentine/recipes/wiki/Greek-Lentil-and-Spinach-Soup-With-Lemon)
 
 Sides
 * [Green Bean Casserole](https://github.com/rflorentine/recipes/wiki/Green-Bean-Casserole)
@@ -31,7 +31,7 @@ Mains:
 * [Million Dollar Chicken Casserole](https://github.com/rflorentine/recipes/wiki/Million-Dollar-Chicken-Casserole)
 * [Pot Roast with InstaPot](https://github.com/rflorentine/recipes/wiki/Pot-Roast-with-InstaPot)
 * [Roast Chicken++](https://github.com/rflorentine/recipes/wiki/Roast-Chicken)
-* [Easy Taco Casserole](https://github.com/rflorentine/recipes/wiki/Easy-Taco-Casserole)
+* [Easy Taco Casserole++](https://github.com/rflorentine/recipes/wiki/Easy-Taco-Casserole)
 
 Misc:
 * [Royal Icing for decorations](https://github.com/rflorentine/recipes/wiki/Royal-Icing-for-Decorations)
