@@ -31,6 +31,7 @@ Mains:
 * [Million Dollar Chicken Casserole](https://github.com/rflorentine/recipes/wiki/Million-Dollar-Chicken-Casserole)
 * [Pot Roast with InstaPot](https://github.com/rflorentine/recipes/wiki/Pot-Roast-with-InstaPot)
 * [Roast Chicken++](https://github.com/rflorentine/recipes/wiki/Roast-Chicken)
+* [Easy Taco Casserole](https://github.com/rflorentine/recipes/wiki/Easy-Taco-Casserole)
 
 Misc:
 * [Royal Icing for decorations](https://github.com/rflorentine/recipes/wiki/Royal-Icing-for-Decorations)
