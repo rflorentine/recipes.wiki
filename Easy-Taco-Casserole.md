@@ -8,7 +8,7 @@
 * 2 t. cumin
 * 1-14 oz can black beans, drained (low-sodium if desired)
 * 1-12 oz can corn, drained (low-sodium if desired)
-* 1-15.5 oz jar of your favorite salsa (or homemade salsa)
+* 1-15.5 oz jar of your favorite salsa (or [homemade salsa](https://github.com/rflorentine/recipes/wiki/Homemade-Salsa))
 * 2 c. shredded Mexican Cheese (I like Tillamook Farmstyle shredded)
 * Corn chips -- best ones are restaurant style.
 * Toppings -- guacamole (store-bought or homemade), tomatoes, cilantro, scallions, avocado, black olives, sour cream
