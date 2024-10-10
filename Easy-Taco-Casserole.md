@@ -11,7 +11,7 @@
 * 1-15.5 oz jar of your favorite salsa (or [homemade salsa](https://github.com/rflorentine/recipes/wiki/Homemade-Salsa))
 * 2 c. shredded Mexican Cheese (I like Tillamook Farmstyle shredded)
 * Corn chips -- best ones are restaurant style.
-* Toppings -- guacamole (store-bought or homemade), tomatoes, cilantro, scallions, avocado, black olives, sour cream
+* Toppings -- guacamole (store-bought or [homemade](https://github.com/rflorentine/recipes/wiki/Homemade-Guacamole)), tomatoes, cilantro, scallions, avocado, black olives, sour cream
 ## Instructions
 1. Prepare salsa and guacamole if making your own.
 2. Preheat oven to 350.
