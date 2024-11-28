@@ -13,7 +13,6 @@ Makes 3 cups -- adjust ingredients as necessary to make larger or smaller portio
 1. Brown garlic in pan with olive oil.
 1. When garlic is browned, add stock liquid. 
 1. Cook mushrooms in liquid made.  When they are soft remove them from the liquid and set aside.  
-1. Add mushroom liquid a little at a time to the roux, stirring constantly with whisk to prevent lumps.
 
 
 
