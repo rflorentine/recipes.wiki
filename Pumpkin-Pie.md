@@ -36,7 +36,7 @@
 1. Whip the eggs until fluffy with a mixer and then slowly add to pumpkin mixture making sure the eggs don't get cooked.  Whisk until smooth and add vanilla.
 1. Preheat oven to 425 degrees.
 1. **Fill the pie crust** Place the partially-baked pie crust on a parchment lined baking sheet.  Carefully pour the pumpkin mixture into the pie crust, filling the crust stopping when you come close to the edge of the crust.
-1. Turn down the temperature to 375. Bake the pie for 30 minutes -- check every 15 minutes -- cover crust if getting too brown -- check for doneness. Bake an additional 10 minutes.  Bake until pie is puffed in the middle but still jiggles when you shake the pan.
+1. Turn down the temperature to 375. Cover the crust before putting in oven. Bake the pie for 30 minutes -- check every 15 minutes --  -- check for doneness by inserting butter knife in center of pie. Bake an additional 10 minutes.  Bake until pie is puffed in the middle but still jiggles when you shake the pan.
 1. Cool pie to room temperature before serving.  Serve with whipped cream or vanilla ice cream.
 
 ## Making ahead
