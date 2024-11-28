@@ -1,3 +1,5 @@
+This recipe is for a 9" square pan. If you use a 9 X 12 pan -- double the ingredients.
+
 ## Ingredients
 * 1 T. Olive Oil
 * 1 # lean ground beef (can sub impossible burger or ground chicken/turkey)
