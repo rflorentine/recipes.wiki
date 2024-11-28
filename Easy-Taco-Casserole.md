@@ -1,4 +1,4 @@
-This recipe is for a 9" square pan. If you use a 9 X 12 pan -- double the ingredients.
+This recipe is for a 8" or 9" square pan. If you use a 9 X 12 pan -- double the ingredients.
 
 ## Ingredients
 * 1 T. Olive Oil
