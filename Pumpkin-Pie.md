@@ -1,17 +1,17 @@
 ## Ingredients
-* 1 unbaked pie crust (Trader Joe's works here or use the recipe [here](https://github.com/rflorentine/recipes/wiki/Natasha's-Flaky-Cream-Cheese-Pie-Crust))
-* 1 15-ounce can of pumpkin puree (2 cups)
-* 1/4 cup granulated sugar
-* 1/4 cup brown sugar
-* 1/2 teaspoon salt
-* 2 teaspoons ground cinnnamon
-* 1 teaspoon ground ginger
-* 1/4 teaspoon ground or fresh nutmeg
-* 1/8 teaspoon ground cloves or allspice or both
-* 3/4 cup whole milk
-* 3/4 cup heavy cream or half and half at room temperature
-* 3 large eggs at room temperature
-* 1 teaspoon vanilla extract
+* 1 unbaked pie crust (Trader Joe's works here or use the recipe [here](https://github.com/rflorentine/recipes/wiki/Natasha's-Flaky-Cream-Cheese-Pie-Crust)) -- cut recipe in half for 8" pie crust
+* 2 15-ounce can of pumpkin puree (2 cups)
+* 1/2 cup granulated sugar
+* 1/2 cup brown sugar
+* 1 teaspoon salt
+* 4 teaspoons ground cinnnamon
+* 2 teaspoon ground ginger
+* 1/2 teaspoon ground or fresh nutmeg
+* 1/4 teaspoon ground cloves or allspice or both
+* 1 1/2 cup whole milk
+* 1 1/2 cup heavy cream or half and half at room temperature
+* 6 large eggs at room temperature
+* 2 teaspoon vanilla extract
 
 ## Tools
 * 1 9 1/2 inch deep dish pie plate
