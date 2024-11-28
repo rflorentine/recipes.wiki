@@ -1,15 +1,19 @@
-Makes 3 cups
+Makes 3 cups -- adjust ingredients as necessary to make larger or smaller portions
 
 ## Ingredients for Mushroom Stock:
 * 3 tsp Better than Bouillion Mushroom Stock
 * 3 cups water
 * 3 cloves of garlic or 1 1/2 tsp minced garlic
-* 1 cup mushrooms — Chantrelle, Oyster, Crimini, Portabello
+* 1 cup mushrooms — Chantrelle, Oyster, Crimini, Portabello (or as much as you want)
+* Olive oil
 
 ## Directions for mushroom stock
 1. Chop mushrooms into bite size pieces
-1. Brown garlic in pan — add liquid mixed with bouillon.  
-1. Cook mushrooms in liquid.  When they are soft remove them from the liquid.  Set liquid aside to add to roux.
+1. Combine water with bouillon to make stock.
+1. Brown garlic in pan with olive oil.
+1. When garlic is browned, add stock liquid. 
+1. Cook mushrooms in liquid made.  When they are soft remove them from the liquid and set aside.  Set mushroom liquid a little at a time to the roux, stirring constantly with whisk to prevent lumps.
+
 
 
 ## Ingredients for Gravy:
