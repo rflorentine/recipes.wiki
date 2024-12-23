@@ -1,5 +1,5 @@
 ## Ingredients
-* Nonstick cooking spray or butter for the pan
+* Nonstick cooking spray or butter for the pan -- works best with metal loaf pan
 * 3-5 medium ripe bananas
 * 2 large eggs
 * 4 T. plain yogurt
