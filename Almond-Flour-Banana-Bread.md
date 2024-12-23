@@ -5,7 +5,7 @@
 * 4 T. plain yogurt
 * 2 T. brown sugar
 * 1 teaspoon vanilla extract
-* 2 1/2 cups (250g) super-fine almond flour
+* 2 1/2 cups (250g) super-fine almond flour (I used Bob's Red Mill Super Fine Almond Flour)
 * 1 teaspoon ground cinnamon
 * 1/4 t. allspice
 * 1/4 t. grated nutmeg
