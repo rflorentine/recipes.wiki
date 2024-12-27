@@ -23,5 +23,5 @@
 1. Mix together almond flour, cinnamon, allspice, nutmeg, salt, and baking soda in a separate bowl.
 1. Chop up nuts and mix with raisins.
 1. Add flour mixture to liquid mixture and mix thoroughly.
-1. Mix in raisins and walnuts
+1. Mix in raisins and walnuts OR chocolate chips
 1. Pour in to pre-greased baking pan and bake for 50 minutes.  Check that skewer or knife comes out clean when inserted in center.  Bake additional time if needed.
