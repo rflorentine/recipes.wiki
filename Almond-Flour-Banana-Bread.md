@@ -13,6 +13,7 @@
 * 1/2 teaspoon kosher salt
 * 1/2 cup raisins
 * 1/2 cup chopped walnuts
+* OR 3/4 cup chocolate chips
 
 ## Instructions
 1. Preheat oven to 350.  Butter a metal loaf pan with cooking spray or butter.
