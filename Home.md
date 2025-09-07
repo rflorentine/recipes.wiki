@@ -19,6 +19,7 @@ Salads:
 
 Soups
 * [Greek-Lentil-and-Spinach-Soup-With-Lemon++ (v)](https://github.com/rflorentine/recipes/wiki/Greek-Lentil-and-Spinach-Soup-With-Lemon)
+* [Red-Lentila-Barley-Soup (v)] (https://github.com/rflorentine/recipes/wiki/Red-Lentil-Barley-Soup)
 
 Sides
 * [Green Bean Casserole (v)](https://github.com/rflorentine/recipes/wiki/Green-Bean-Casserole)
