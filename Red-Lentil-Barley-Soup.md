@@ -1,3 +1,4 @@
+## Ingredients ##
 * 100 g barley
 * 120 g red lentils
 * 150 g fennel
@@ -13,7 +14,7 @@
 * 2 1/2 T lemon juice
 * half a bunch cilantro -- separate stems from leaves 
 
-
+## Steps ##
 1. Put barley in insta-pot and cook with 2 c water and 18 g. veggie bouillon --(pearl barley — 16 min)  (hulled barley — 20 min), 10 minute natural release
 1. Slice onions/leeks and cook with olive oil until they start to brown
 1. Meanwhile, chop carrots, fennel, and cilantro stems. Add to pot and cook until somewhat tender.
