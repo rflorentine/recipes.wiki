@@ -1,3 +1,5 @@
+Recipe modified from [NYT Cooking](https://cooking.nytimes.com/recipes/1025128-red-lentil-barley-stew?smid=share-url)
+
 ## Ingredients ##
 * 100 g barley
 * 120 g red lentils
