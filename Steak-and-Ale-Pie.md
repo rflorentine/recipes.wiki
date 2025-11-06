@@ -16,11 +16,11 @@ Ingredients for the filling
 * Salt and black pepper
 
 Ingredients for the pastry
-• 300 g plain flour
-• 150 g cold unsalted butter, cubed
-• 1 egg yolk
-• 3–4 tbsp cold water
-• 1 egg, beaten, for glazing
+* 300 g plain flour
+* 150 g cold unsalted butter, cubed
+* 1 egg yolk
+* 3–4 tbsp cold water
+* 1 egg, beaten, for glazing
 
 For serving
 * Chips
