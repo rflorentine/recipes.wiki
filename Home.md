@@ -34,6 +34,7 @@ Mains:
 * [Pot Roast with InstaPot](https://github.com/rflorentine/recipes/wiki/Pot-Roast-with-InstaPot)
 * [Roast Chicken++](https://github.com/rflorentine/recipes/wiki/Roast-Chicken)
 * [Easy Taco Casserole++ (v)](https://github.com/rflorentine/recipes/wiki/Easy-Taco-Casserole)
+* [Steak & Ale Pie](https://github.com/rflorentine/recipes/wiki/Steak-and-Ale-Pie)
 
 Misc:
 * [Royal Icing for decorations](https://github.com/rflorentine/recipes/wiki/Royal-Icing-for-Decorations)
