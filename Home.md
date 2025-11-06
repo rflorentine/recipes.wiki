@@ -35,6 +35,7 @@ Mains:
 * [Roast Chicken++](https://github.com/rflorentine/recipes/wiki/Roast-Chicken)
 * [Easy Taco Casserole++ (v)](https://github.com/rflorentine/recipes/wiki/Easy-Taco-Casserole)
 * [Steak & Ale Pie](https://github.com/rflorentine/recipes/wiki/Steak-and-Ale-Pie)
+* [Egyptian Lamb Shoulder](https://github.com/rflorentine/recipes/wiki/Egyptian-Lamb-Shoulder)
 
 Misc:
 * [Royal Icing for decorations](https://github.com/rflorentine/recipes/wiki/Royal-Icing-for-Decorations)
