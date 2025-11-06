@@ -27,9 +27,7 @@ Cooking the lamb
 
 1. Remove the lamb from the fridge an hour before cooking. Preheat the oven to 160C (fan).
 
-1. Cut two extra large sheets of baking paper, about 2 metres in length. Crumple each into a ball and
-1. submerge in a bowl of hot water to soften for about 30 seconds or run it under a very hot tap. The
-1. sheets should soften becoming cloth-like, making them easy to wrap around food.
+1. Cut two extra large sheets of baking paper, about 2 metres in length. Crumple each into a ball and submerge in a bowl of hot water to soften for about 30 seconds or run it under a very hot tap. The sheets should soften becoming cloth-like, making them easy to wrap around food.
 
 1. Place the sheets on your kitchen counter overlapping to form a cross.
 
