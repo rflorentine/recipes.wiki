@@ -1,3 +1,4 @@
+Modified from: [Cakes by MK](https://cakesbymk.com/recipe/soft-lemon-cake/#recipe)
 Ingredients:
 * 2 cups (240 g) flour - regular, all purpose
 * ¼ cup (30 g) cornstarch
@@ -23,7 +24,7 @@ Ingredients:
 
 
 Lemon Curd
-1 batch [of my eggless lemon curd recipe](https://cakesbymk.com/recipe/eggless-lemon-curd/)
+1 batch [of eggless lemon curd recipe for filling](https://cakesbymk.com/recipe/eggless-lemon-curd/)
 Cream Cheese Frosting
 1 batch [of my cream cheese frosting recipe](https://cakesbymk.com/recipe/the-best-cream-cheese-frosting/)
 
