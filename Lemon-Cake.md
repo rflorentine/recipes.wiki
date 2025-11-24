@@ -27,6 +27,6 @@ Ingredients:
 Lemon Curd
 1 batch MK's  [of eggless lemon curd recipe for filling](https://cakesbymk.com/recipe/eggless-lemon-curd/)
 
-Cream Cheese Frosting by MK
-1 batch [of my cream cheese frosting recipe](https://cakesbymk.com/recipe/the-best-cream-cheese-frosting/)
+Cream Cheese Frosting 
+1 batch [of MK's cream cheese frosting recipe](https://cakesbymk.com/recipe/the-best-cream-cheese-frosting/)
 
