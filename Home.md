@@ -11,6 +11,7 @@ Desserts:
 * [Pumpkin Cheesecake Cookies (v)](https://www.delish.com/cooking/recipe-ideas/a44178862/pumpkin-cheesecake-cookies-recipe/)
 * [Sweet Potato Pie (v)](https://github.com/rflorentine/recipes/wiki/Sweet-Potato-Pie)
 * [Almond Flour Banana Bread (v)](https://github.com/rflorentine/recipes/wiki/Almond-Flour-Banana-Bread)
+* [Lemon Cake] (https://github.com/rflorentine/recipes/wiki/Lemon-Cake)
 
 
 Salads:
