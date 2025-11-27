@@ -11,7 +11,7 @@ Ingredients for the filling
 * 500 ml ale
 * 500 ml beef stock
 * 1 Tbsp whole grain mustard
-* 2 Tbsp cornflour, mixed with a little cold water
+* 2 Tbsp cornstarch, mixed with a little cold water
 * Small bunch of flat-leaf parsley, chopped
 * Salt and black pepper
 
