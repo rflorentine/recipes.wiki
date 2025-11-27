@@ -7,11 +7,11 @@ Ingredients for the filling
 * 2 onions, finely diced
 * 3 cloves garlic, finely chopped
 * 2 sprigs rosemary, leaves finely chopped
-* 2 tbsp tomato paste
+* 2 Tbsp tomato paste
 * 500 ml ale
 * 500 ml beef stock
-* 1 tbsp whole grain mustard
-* 2 tsp cornflour, mixed with a little cold water
+* 1 Tbsp whole grain mustard
+* 2 Tbsp cornflour, mixed with a little cold water
 * Small bunch of flat-leaf parsley, chopped
 * Salt and black pepper
 
@@ -32,4 +32,4 @@ For serving
 
 1. For the pastry, rub the butter into the flour with a pinch of salt until it resembles breadcrumbs. Stir in the egg yolk and just enough cold water to bring it together. Wrap and chill for 30 minutes.
 
-1. Heat the oven to 200°C. Roll out two-thirds of the pastry and line a pie dish. Fill with the cooled beef mixture, roll out the remaining pastry for the lid, and seal the edges well. Brush with beaten egg and cut a small vent in the centre. Bake for 30–40 minutes until golden and crisp.
+1. Heat the oven to 390°F on Intensive. Roll out two-thirds of the pastry and line a pie dish. Fill with the cooled beef mixture, roll out the remaining pastry for the lid, and seal the edges well. Brush with beaten egg and cut a small vent in the centre. Bake for 30–40 minutes until golden and crisp.
