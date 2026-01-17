@@ -12,14 +12,14 @@
 * 15 ounces assorted chocolate chips (about 2 1/2 cups; 425g), not chopped chocolate; see note
 * 8 1/2 ounces raw walnut pieces or lightly toasted pecan pieces (shy 1 3/4 cups; 240g)
 
-**To Prepare the Dough: **
+**To Prepare the Dough:**
 1. Combine butter, light brown sugar, white sugar, vanilla extract, salt, baking powder, baking soda, and nutmeg in the bowl of a stand mixer fitted with a paddle attachment. Mix on low to moisten, then increase speed to medium and beat until soft, fluffy, and pale, about 8 minutes; halfway through, pause to scrape bowl and beater with a flexible spatula. 
 1. With mixer running, add eggs one at a time, letting each incorporate fully before adding the next. 
 1. Reduce speed to low, then add the flour all at once. 
 1. When flour is incorporated, add chocolate chips and nuts and keep mixing until dough is homogeneous. 
 1. Divide dough into 8 equal portions (about 6 ounces/170g each) and round each into a smooth ball. Wrap in plastic and refrigerate at least 12 hours before baking; if well protected from air, the dough can be kept in the fridge up to 1 week (see Make-Ahead and Storage).
 
-**To Bake: **
+**To Bake:**
 1. Adjust oven rack to middle position and preheat to 350°F (180°C). 
 1. Line an aluminum half-sheet pan with parchment paper. 
 1. When the oven comes to temperature, arrange up to 4 portions of cold dough on prepared pan, leaving ample space between them to account for spread. 
