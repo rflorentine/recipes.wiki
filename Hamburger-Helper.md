@@ -17,7 +17,7 @@ Adapted from [Hamburger Helper](https://www.simplyrecipes.com/homemade-hamburger
 * 6 ounces shredded sharp Cheddar cheese (about 1 1/2 cups)
 * 1 bag of frozen peas
 
-#Instructions
+# Instructions
 1. Heat a large, deep-sided skillet over medium-high heat. Add the beef and onion. Cook, stirring occasionally to break the meat into crumbles, until browned and no longer pink, about 5 minutes. Spoon off and discard any fat.
 
 1. Stir in the tomato paste, and spices.   Cook, stirring constantly, until fragrant, about 1 minute.  Taste to additional spices.
