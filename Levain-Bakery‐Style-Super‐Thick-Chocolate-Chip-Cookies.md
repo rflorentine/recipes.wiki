@@ -20,7 +20,7 @@
 1. Divide dough into 8 equal portions (about 6 ounces/170g each) and round each into a smooth ball. Wrap in plastic and refrigerate at least 12 hours before baking; if well protected from air, the dough can be kept in the fridge up to 1 week (see Make-Ahead and Storage).
 
 **To Bake:**
-1. In Instapot on Air Fry, 320°F for 13 minutes.
+1. In Instapot on Air Fry, put cookie on parchment paper and "bake" 325°F for 13 minutes.
 1. Adjust oven rack to middle position and preheat to 350°F (180°C). 
 1. Line an aluminum half-sheet pan with parchment paper. 
 1. When the oven comes to temperature, arrange up to 4 portions of cold dough on prepared pan, leaving ample space between them to account for spread. 
