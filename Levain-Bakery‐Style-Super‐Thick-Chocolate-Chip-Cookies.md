@@ -25,7 +25,7 @@
 **To Bake in oven:**
 1. Thaw frozen dough to 40°F (4°C) before baking.
 1. Adjust oven rack to middle position and preheat non-convection oven to 350°F (180°C). For convection reduce temp by 25°F (15°C).
-1. Line an aluminum half-sheet pan with parchment paper. 
+1. Line an aluminum half-sheet pan with parchment paper. Instead of reducing the temperature, you can keep the temperature the same and reduce the cooking time by half.
 1. When the oven comes to temperature, arrange up to 4 portions of cold dough on prepared pan, leaving ample space between them to account for spread. 
 1. If you like, sprinkle with additional salt to taste. Bake until cookies are puffed and lightly brown, about 22 minutes, or to an internal temperature of between 175 and 185°F (79 and 85°C). The ideal temperature will vary from person to person; future rounds can be baked more or less to achieve desired consistency.
 1. Cool cookies directly on baking sheet until no warmer than 100°F (38°C) before serving. Enjoy warm, or within 12 hours; these cookies taste best when freshly baked 
