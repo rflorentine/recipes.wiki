@@ -1,7 +1,7 @@
 # Ingredients
 * 4 ounces unsalted American butter (about 1/2 cup; 113g), softened to about 65°F (18°C)
 * 2 ounces light brown sugar (about 1/4 cup, firmly packed; 56.5g)
-* 1 3/4 ounces white sugar, preferably well toasted (about 1/4 cup; 50g)
+* 1 ounces white sugar, preferably well toasted (about 1/8 cup; 25g)
 * 1/2 ounce vanilla extract (about 1 tablespoon; 15g)
 * 1 teaspoons (8g) Diamond Crystal kosher salt; for table salt, use about half as much by volume or the same weight (plus more for sprinkling, if desired)
 * 1 3/4 teaspoons baking powder
