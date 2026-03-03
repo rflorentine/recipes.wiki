@@ -23,6 +23,7 @@
 1. In Instapot on Air Fry, put cookie on parchment paper and "bake" 325°F for 13 minutes.
 
 **To Bake in oven:**
+1. Thaw frozen dough to 40°F (4°C) before baking.
 1. Adjust oven rack to middle position and preheat non-convection oven to 350°F (180°C). For convection reduce temp by 25°F (15°C).
 1. Line an aluminum half-sheet pan with parchment paper. 
 1. When the oven comes to temperature, arrange up to 4 portions of cold dough on prepared pan, leaving ample space between them to account for spread. 
