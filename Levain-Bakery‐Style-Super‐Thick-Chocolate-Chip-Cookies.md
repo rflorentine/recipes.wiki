@@ -21,6 +21,7 @@
 
 **To Bake in Instapot:**
 1. In Instapot on Air Fry, put cookie on parchment paper and "bake" 325°F for 13 minutes.
+
 **To Bake in oven:**
 1. Adjust oven rack to middle position and preheat non-convection oven to 350°F (180°C). For convection reduce temp by 25°F (15°C).
 1. Line an aluminum half-sheet pan with parchment paper. 
