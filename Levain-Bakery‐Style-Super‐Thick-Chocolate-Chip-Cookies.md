@@ -19,14 +19,15 @@
 1. When flour is incorporated, add chocolate chips and nuts and keep mixing until dough is homogeneous. 
 1. Divide dough into 8 equal portions (about 6 ounces/170g each) and round each into a smooth ball. Wrap in plastic and refrigerate at least 12 hours before baking; if well protected from air, the dough can be kept in the fridge up to 1 week (see Make-Ahead and Storage).
 
-**To Bake:**
+**To Bake in Instapot:**
 1. In Instapot on Air Fry, put cookie on parchment paper and "bake" 325°F for 13 minutes.
-1. Adjust oven rack to middle position and preheat to 350°F (180°C). 
+**To Bake in oven:**
+1. Adjust oven rack to middle position and preheat non-convection oven to 350°F (180°C). For convection reduce temp by 25°F (15°C).
 1. Line an aluminum half-sheet pan with parchment paper. 
 1. When the oven comes to temperature, arrange up to 4 portions of cold dough on prepared pan, leaving ample space between them to account for spread. 
 1. If you like, sprinkle with additional salt to taste. Bake until cookies are puffed and lightly brown, about 22 minutes, or to an internal temperature of between 175 and 185°F (79 and 85°C). The ideal temperature will vary from person to person; future rounds can be baked more or less to achieve desired consistency.
 1. Cool cookies directly on baking sheet until no warmer than 100°F (38°C) before serving. Enjoy warm, or within 12 hours; these cookies taste best when freshly baked 
 
 **Make-Ahead and Storage**
-The portioned cookie dough can be wrapped tightly in plastic and refrigerated for up to 1 week. Alternatively, the portions can be individually wrapped, then placed in a freezer-safe zip-top bag and frozen for up to 6 months. Thaw frozen dough to 40°F (4°C), unwrap, and bake as directed.
+The portioned cookie dough can be individually wrapped tightly in plastic and refrigerated for up to 1 week. Alternatively, the portions can be individually wrapped, then placed in a freezer-safe zip-top bag and frozen for up to 6 months. Thaw frozen dough to 40°F (4°C), unwrap, and bake as directed.
 These cookies taste best when freshly baked, but leftovers may be stored in an airtight container at room temperature up to 2 days; rewarm briefly in a 350°F (180°C) oven before serving.
