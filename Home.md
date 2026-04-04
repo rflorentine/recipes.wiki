@@ -1,6 +1,9 @@
 Welcome to the recipes wiki!
 Fully Tested recipes have a ++; v is for vegetarian
 
+Breakfast Items:
+* [Oatmeal Breakfast Bars++ (v)](https://github.com/rflorentine/recipes/wiki/Oatmeal-Breakfast-Bars)
+
 Desserts:
 * [Apple Pie++(v)](https://github.com/rflorentine/recipes/wiki/Apple-Pie)
 * [Cream Cheese Pie Crust++(v)](https://github.com/rflorentine/recipes/wiki/Natasha's-Flaky-Cream-Cheese-Pie-Crust)
