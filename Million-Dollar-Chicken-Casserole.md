@@ -1,7 +1,7 @@
 Adapted from [All Recipes](https://www.allrecipes.com/recipe/8422645/million-dollar-chicken-casserole/?print)
 
 ## Ingredients
-* 2 (10.5 ounce) can low salt cream of chicken soup
+* 2 (10.5 ounce) can low salt or low fat cream of chicken soup
 * 1 cup low-fat cottage cheese
 * 1 cup low-fat sour cream
 * 8 ounces low-fat cream cheese, at room temperature
