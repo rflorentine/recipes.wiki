@@ -42,6 +42,7 @@ Mains:
 * [Steak & Ale Pie](https://github.com/rflorentine/recipes/wiki/Steak-and-Ale-Pie)
 * [Egyptian Lamb Shoulder](https://github.com/rflorentine/recipes/wiki/Egyptian-Lamb-Shoulder)
 * [Hamburger Helper](https://github.com/rflorentine/recipes/wiki/Hamburger-Helper)
+& [Ground Beef Fajita Casserole](https://github.com/rflorentine/recipes/wiki/Ground-Beef-Fajita-Casserole)
 
 Misc:
 * [Royal Icing for decorations](https://github.com/rflorentine/recipes/wiki/Royal-Icing-for-Decorations)
