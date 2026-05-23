@@ -9,7 +9,7 @@ Desserts:
 * [Cream Cheese Pie Crust++(v)](https://github.com/rflorentine/recipes/wiki/Natasha's-Flaky-Cream-Cheese-Pie-Crust)
 * [Chocolate Cake++(v)](https://github.com/rflorentine/recipes/wiki/Chocolate-Cake)
 * [Japanese Cheese Cake (v)](https://github.com/rflorentine/recipes/wiki/Japanese-Cheese-Cake)
-* [Choc Chip Cookies (v)](https://github.com/rflorentine/recipes/wiki/Chocolate-Chip-Cookies)
+* [Chocolate Chip Cookies (v)](https://github.com/rflorentine/recipes/wiki/Chocolate-Chip-Cookies)
 * [Peach Pie++ (v)](https://github.com/rflorentine/recipes/wiki/Peach-Pie)
 * [Pumpkin Pie++ (v)](https://github.com/rflorentine/recipes/wiki/Pumpkin-Pie)
 * [Pumpkin Cheesecake Cookies (v)](https://www.delish.com/cooking/recipe-ideas/a44178862/pumpkin-cheesecake-cookies-recipe/)
