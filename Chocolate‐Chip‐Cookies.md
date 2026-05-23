@@ -1,3 +1,4 @@
+Modeled after the Levain Bakery style extra thick chocolate chip cookies
 # Ingredients
 * 4 ounces unsalted American butter (about 1/2 cup; 113g), softened to about 65°F (18°C)
 * 2 ounces light brown sugar (about 1/4 cup, firmly packed; 56.5g)
