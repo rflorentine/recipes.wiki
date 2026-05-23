@@ -10,7 +10,7 @@ Modeled after the Levain Bakery style extra thick chocolate chip cookies
 * Pinch of grated nutmeg
 * 2 large eggs (about 3 1/2 ounces; 100g), straight from the fridge
 * 10 ounces all-purpose flour (about 2 1/4 cups, spooned; 283g), such as Gold Medal
-* 15 ounces assorted DARK chocolate chips (about 2 1/2 cups; 425g), not chopped chocolate; see note
+* 15 ounces assorted DARK chocolate chips (about 2 1/2 cups; 425g), not chopped chocolate
 * 8 1/2 ounces raw walnut pieces or lightly toasted pecan pieces (shy 1 3/4 cups; 240g)
 
 **To Prepare the Dough:**
