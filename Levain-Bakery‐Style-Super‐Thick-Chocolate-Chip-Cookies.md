@@ -17,18 +17,19 @@
 1. With mixer running, add eggs one at a time, letting each incorporate fully before adding the next. 
 1. Reduce speed to low, then add the flour all at once. 
 1. When flour is incorporated, add chocolate chips and nuts and keep mixing until dough is homogeneous. 
-1. Divide dough into 8 equal portions (about 6 ounces/170g each) and round each into a smooth ball. Wrap in plastic and refrigerate at least 12 hours before baking; if well protected from air, the dough can be kept in the fridge up to 1 week (see Make-Ahead and Storage).
-
-**To Bake in Instapot:**
-1. In Instapot on Air Fry, put cookie on parchment paper and "bake" 325°F for 13 minutes.
+1. Divide dough into equal portions, (either 2 oz, 4 oz, or 6 oz) and round each into a smooth ball. Wrap in plastic wrap or parchment paper inside ziplock bags. Refrigerate at least 12 hours before baking; if well protected from air, the dough can be kept in the fridge up to 1 week.
 
 **To Bake in oven:**
 1. Thaw frozen dough to 40°F (4°C) before baking.
-1. Adjust oven rack to middle position and preheat non-convection oven to 350°F (180°C). For convection reduce temp by 25°F (15°C) or  reduce the cooking time by 20–25%.
+1. Adjust oven rack to middle position and preheat non-convection oven to 350°F (180°C). For convection ovens reduce temp by 25°F (15°C) or  reduce the cooking time by 20–25%.
 1. Line an aluminum half-sheet pan with parchment paper.
-1. When the oven comes to temperature, arrange up to 4 portions of cold dough on prepared pan, leaving ample space between them to account for spread. 
-1. If you like, sprinkle with additional salt to taste. Bake until cookies are puffed and lightly brown, about 22 minutes, or to an internal temperature of between 175 and 185°F (79 and 85°C). The ideal temperature will vary from person to person; future rounds can be baked more or less to achieve desired consistency.
-1. Cool cookies directly on baking sheet until no warmer than 100°F (38°C) before serving. Enjoy warm, or within 12 hours; these cookies taste best when freshly baked 
+1. When the oven comes to temperature, arrange the dough on the sheet leaving ample space between them to account for spread.  
+1. If you like, sprinkle with additional salt to taste. 
+1. Bake until cookies are puffed and lightly brown or to an internal temperature of between 175 and 185°F (79 and 85°C).  For 6 oz cookies baking time is about 22 minutes (non-convection).  For 4 oz, cookies, 10-15 minutes (non-convection).  For 2 oz cookies, 8-10 minutes (non-convection) 
+1. Cool cookies directly on baking sheet until no warmer than 100°F (38°C) before serving. Enjoy warm, or within 12 hours; these cookies taste best when freshly baked.
+
+**To Bake in Instapot air fryer:**
+1. In Instapot on Air Fry, put cookie on parchment paper and "bake" 325°F for 13 minutes.
 
 **Make-Ahead and Storage**
 The portioned cookie dough can be individually wrapped tightly in plastic and refrigerated for up to 1 week. Alternatively, the portions can be individually wrapped, then placed in a freezer-safe zip-top bag and frozen for up to 6 months. Thaw frozen dough to 40°F (4°C), unwrap, and bake as directed.
